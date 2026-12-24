@@ -5,7 +5,7 @@ Tar bort pausreklam och svart skärm på TV4 Play så att stillbilden alltid syn
 ## Installera som Userscript (enklast — Chrome & Firefox)
 
 1. Installera [Tampermonkey](https://www.tampermonkey.net/) eller [Violentmonkey](https://violentmonkey.github.io/)
-2. **[Klicka här för att installera skriptet (1 klick)](https://raw.githubusercontent.com/musaAmir/tv4play-clean-pause/main/tv4play-clean-pause.user.js)**
+2. **[Installera via Greasy Fork](https://greasyfork.org/sv/scripts/612800-tv4-play-ren-pausbild)** eller **[direkt från GitHub (1 klick)](https://raw.githubusercontent.com/musaAmir/tv4play-clean-pause/main/tv4play-clean-pause.user.js)**
 
 ## Installera som webbläsartillägg
 
