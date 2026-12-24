@@ -1,0 +1,17 @@
+/* Zero-flicker hiding of TV4 Play pause ad overlay & black backdrop */
+html:not([data-tv4-clean-pause="off"]) .avod-web-player-pause,
+html:not([data-tv4-clean-pause="off"]) .avod-web-player-pause .pause-image,
+html:not([data-tv4-clean-pause="off"]) .visit-advertiser-link,
+html:not([data-tv4-clean-pause="off"]) .avod-web-player-skin div:has(> div > #close-pause-ad-button):not(:has(#skin-container)) {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+/* Optional instant hide of player controls & gradient while inspecting a paused frame */
+html:not([data-tv4-clean-pause="off"])[data-tv4-clean-pause-hide-ui="on"] #skin-container {
+  opacity: 0 !important;
+  pointer-events: none !important;
+  transition: opacity 0.12s ease !important;
+}

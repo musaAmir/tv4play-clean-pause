@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "TV4 Play — Ren Pausbild",
+  "version": "1.0.0",
+  "description": "Tar bort pausreklam och svart skärm på TV4 Play så att stillbilden alltid syns när du pausar.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "action": {
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "default_title": "TV4 Play — Ren Pausbild",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.tv4play.se/*",
+        "https://tv4play.se/*"
+      ],
+      "css": ["content.css"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ]
+}

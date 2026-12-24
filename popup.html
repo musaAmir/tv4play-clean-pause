@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TV4 Play — Ren Pausbild</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="card">
+      <header class="header">
+        <div class="badge" aria-hidden="true">||</div>
+        <div>
+          <h1>TV4 Play — Ren Pausbild</h1>
+          <p id="status" class="status">Kontrollerar flik…</p>
+        </div>
+      </header>
+
+      <section class="controls">
+        <label class="toggle-row">
+          <div class="toggle-copy">
+            <span class="toggle-title">Aktivera ren pausbild</span>
+            <span class="toggle-desc">Tar bort pausreklam och svart skärm</span>
+          </div>
+          <input id="enabled-toggle" type="checkbox" checked />
+          <span class="switch" aria-hidden="true"></span>
+        </label>
+
+        <label class="toggle-row">
+          <div class="toggle-copy">
+            <span class="toggle-title">Dölj kontroller vid paus</span>
+            <span class="toggle-desc">Helt ren bild tills du rör musen</span>
+          </div>
+          <input id="hide-ui-toggle" type="checkbox" />
+          <span class="switch" aria-hidden="true"></span>
+        </label>
+      </section>
+
+      <footer class="footer">
+        Tryck <kbd>H</kbd> i spelaren för att snabbt dölja/visa kontroller.
+      </footer>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
