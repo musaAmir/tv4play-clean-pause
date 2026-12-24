@@ -1,8 +1,12 @@
 // ==UserScript==
 // @name         TV4 Play — Ren Pausbild
-// @namespace    https://www.tv4play.se/
+// @namespace    https://github.com/musaAmir/tv4play-clean-pause
 // @version      1.0.0
 // @description  Tar bort pausreklam och svart skärm på TV4 Play så att stillbilden alltid syns när du pausar. Tryck H för att dölja/visa spelarkontrollerna.
+// @author       Amir Musa
+// @license      MIT
+// @homepageURL  https://github.com/musaAmir/tv4play-clean-pause
+// @supportURL   https://github.com/musaAmir/tv4play-clean-pause/issues
 // @match        https://www.tv4play.se/*
 // @match        https://tv4play.se/*
 // @run-at       document-start

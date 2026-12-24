@@ -1,16 +1,23 @@
 # TV4 Play — Ren Pausbild
 
-Ett litet Chrome-tillägg som tar bort pausreklam och den svarta pausbakgrunden (`.avod-web-player-pause`) på TV4 Play så att du alltid ser den pausade stillbilden direkt.
+Tar bort pausreklam och svart skärm på TV4 Play så att stillbilden alltid syns när du pausar.
 
-## Hur det fungerar
+## Installera som Userscript (enklast — Chrome & Firefox)
 
-1. **CSS utan blink (`content.css`)**: Döljer `.avod-web-player-pause`, `.visit-advertiser-link` och "Annons / Stäng annons"-raden direkt vid sidladdning.
-2. **Ren avstängning av pausläget (`content.js`)**: Bevakar `.avod-web-player-pause` med `MutationObserver` och triggar TV4 Plays egen `#close-pause-ad-button` (`pointerdown`) så att spelarens interna `isPauseAd`-läge återställs och vanliga kontroller fungerar som de ska.
-3. **Snabbknapp `H`**: Tryck `H` i spelaren för att direkt dölja/visa spelarens kontroller och gradient när du vill detaljgranska bilden. Det finns även ett val i popupen för att dölja kontroller automatiskt vid paus.
+1. Installera [Tampermonkey](https://www.tampermonkey.net/) eller [Violentmonkey](https://violentmonkey.github.io/)
+2. **[Klicka här för att installera skriptet (1 klick)](https://raw.githubusercontent.com/musaAmir/tv4play-clean-pause/main/tv4play-clean-pause.user.js)**
 
-## Installation i Chrome
+## Installera som webbläsartillägg
 
-1. Öppna `chrome://extensions`
-2. Slå på **Utvecklarläge** (uppe till höger)
-3. Klicka **Läs in opaketerat tillägg** och välj mappen `/Users/amirmusa/Projects/Extensions/tv4play-clean-pause`
-4. Ladda om din TV4 Play-flik
+Ladda ner rätt paket från [Releases](https://github.com/musaAmir/tv4play-clean-pause/releases/latest):
+
+- **Chrome / Edge / Brave / Arc:** Packa upp `tv4play-clean-pause-chromium.zip`, öppna `chrome://extensions`, slå på **Utvecklarläge** och välj **Läs in opaketerat tillägg**.
+- **Firefox:** Öppna `about:debugging#/runtime/this-firefox`, klicka **Läs in tillfälligt tillägg** och välj `tv4play-clean-pause-firefox.zip` *(för permanent installation i Firefox rekommenderas userscriptet ovan)*.
+
+## Tips
+
+Tryck `H` i spelaren för att snabbt dölja eller visa spelarkontrollerna medan videon är pausad.
+
+---
+
+*Inofficiellt projekt utan koppling till TV4. [MIT-licens](LICENSE).*
